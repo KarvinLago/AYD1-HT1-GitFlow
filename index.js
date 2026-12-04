@@ -9,7 +9,7 @@ const server = http.createServer((req, res) => {
       JSON.stringify(
         {
           nombre: "Karvin Armaldo Lago Pérez",
-          cancion_favorita: "CHOLO, de Junior H y Gael Valenzuela",
+          album_favorito: "DEPR</3$$ED MFKZ",
         },
         null,
         2
